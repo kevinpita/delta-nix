@@ -1,17 +1,17 @@
 {
-  "version": "0.30.1",
+  "version": "0.31.1",
   "platforms": {
     "x86_64-linux": {
-      "url": "https://releases.delta.dev/releases/stable/0.30.1/delta-linux-x86_64.tar.gz",
-      "hash": "sha256-HDOa7cHCpy+MZ4ATeeF3LS0RojxQdydF1h6dghVtSmk="
+      "url": "https://releases.delta.dev/releases/stable/0.31.1/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-bJKUNXN070OK61Qqk7uhNemdSv6yUggnc/3o514JNQU="
     },
     "aarch64-linux": {
-      "url": "https://releases.delta.dev/releases/stable/0.30.1/delta-linux-aarch64.tar.gz",
-      "hash": "sha256-0vkHphu2H5NlC8isQU8ddfpNmeK2Qyzn/2rL3Q+tOU0="
+      "url": "https://releases.delta.dev/releases/stable/0.31.1/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-9EQ00Wy3dTsBI4Hy4PdLq9A5FlE74X6m5YJPaaDb/Qo="
     },
     "aarch64-darwin": {
-      "url": "https://releases.delta.dev/releases/stable/0.30.1/macos/aarch64/Delta.app.zip",
-      "hash": "sha256-80y0RISGvTpSxlyMi8g3SfDg53pfe6F5eC3o23ppvL4="
+      "url": "https://releases.delta.dev/releases/stable/0.31.1/macos/aarch64/Delta.app.zip",
+      "hash": "sha256-OOBfhRzIpY5CrciHUtumSumTYd8pKbZa1gavGx6zEMA="
     }
   }
 }
